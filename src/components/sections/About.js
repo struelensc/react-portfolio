@@ -7,15 +7,23 @@ export default function About() {
       <div className="p-lg-5 justify-content-center">
         <div className="text-center">
           <div id="aboutContent">
-            <h2 className="statement-text pb-5">Hello, I'm Courtney!</h2>
+            <h2 className="statement-text pb-5">Hi! I'm Courtney👋</h2>
             <p>
-              I'm a passionate Full-Stack Web Developer with an Associate in
-              Science in Physics. With a background in physics and a
-              certification in Full Stack Web Development from the University of
-              Washington, I bring a unique blend of scientific curiosity and
-              technical expertise to my work. Driven by a passion for continuous
-              learning and growth, I am dedicated to creating innovative
-              solutions and embracing new challenges.
+              I'm a full-time Physics and Astronomy student at the University of
+              Washington with a background in technical management and coding. I
+              earned a full stack web development certificate through the
+              University of Washington prior to pursuing my Astrophysics degree.
+              Now I have the privilege of combining my interests in pursuit of
+              something bigger than myself.
+              <br />
+              <br />
+              I'm endlessly curious and driven by a passion for continuous
+              learning and growth. I don't back down from a challenge,
+              especially when fueled by caffeine.
+              <br />
+              <br />
+              I'm happy you found my tiny part of the internet and it's nice to
+              meet you.
             </p>
           </div>
         </div>

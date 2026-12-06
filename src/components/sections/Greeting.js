@@ -11,20 +11,17 @@ export default function About({ isSmallScreen }) {
           <h1 className="statement-text">
             {isSmallScreen ? (
               <>
-                Full Stack Web Developer
-                <br /> Physics Student
-                <br />& Coffee Addict
+                Coding
+                <br /> Astrophysics
+                <br />& Tea
               </>
             ) : (
-              <>
-                Full Stack Web Developer, Physics Student,
-                <br />& Coffee Addict
-              </>
+              <>Coding, Astrophysics, & Tea</>
             )}
           </h1>
         </div>
         <div className="profilePhotoContainer">
-          <img className="profilePhoto" alt="Photo of Courtney" src={photo} />
+          <img className="profilePhoto" alt="Courtney" src={photo} />
         </div>
       </Container>
     </section>

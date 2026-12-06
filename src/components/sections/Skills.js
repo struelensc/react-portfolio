@@ -43,6 +43,10 @@ export default function Skills() {
                 <FontAwesomeIcon icon="fa-brands fa-git" size="3x" />
                 <p>git</p>
               </li>
+              {/* <li className="text-center mx-4">
+                <FontAwesomeIcon icon="fa-brands fa-Python" size="3x" />
+                <p>python</p>
+              </li> */}
             </ul>
           </div>
         </div>
