@@ -11,11 +11,16 @@ function Header({ isSmallScreen }) {
           isSmallScreen ? "justify-content-left" : ""
         }`}
       >
-        <h1 className={`statement-text`}>
-          <span className="mainAccent">&lt; </span>
-          <span>{isSmallScreen ? "CS" : "courtney s"}</span>
-          <span className="mainAccent"> /&gt;</span>
-        </h1>
+        <div className="title-block">
+          <h1 className="statement-text" aria-label="Courtney Struelens">
+            courtney struelens
+          </h1>
+          <p className="tagline">
+            {isSmallScreen
+              ? "physics & astronomy student | developer"
+              : "physics & astronomy student | developer | curious about how things work."}
+          </p>
+        </div>
 
         <a className="icon" href={resume} target="_blank" rel="noreferrer">
           <img src={resumeIcon} alt="Resume icon" />
