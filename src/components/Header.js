@@ -17,7 +17,7 @@ function Header({ isSmallScreen }) {
           </h1>
           <p className="tagline">
             {isSmallScreen
-              ? "physics & astronomy student | developer"
+              ? "student | developer"
               : "physics & astronomy student | developer | curious about how things work"}
           </p>
         </div>

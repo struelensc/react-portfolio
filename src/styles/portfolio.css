@@ -1,5 +1,5 @@
 #works {
-  padding: 2rem 4rem;
+  padding: 2rem;
   margin: 10rem auto;
   max-width: 1344px;
   background-color: var(--bg);
@@ -176,5 +176,11 @@
   .gh-link:hover .arrow,
   .gh-link:focus-visible .arrow {
     transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .coming-soon {
+    width: 100%;
   }
 }

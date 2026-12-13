@@ -8,7 +8,7 @@ function Footer() {
     <footer className="footer-extended">
       <div className="container pt-5 d-flex flex-column align-items-center justify-content-center">
         <div className="py-4">
-          <h3>// thank you for stopping by</h3>
+          <h3>&#47;&#47; thank you for stopping by</h3>
         </div>
         <div className="py-5">
           <h2 className="one-liner text-center">

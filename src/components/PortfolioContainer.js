@@ -30,7 +30,7 @@ export default function PortfolioContainer() {
         <Greeting isSmallScreen={isSmallScreen} />
         <About />
         <Skills />
-        <Portfolio />
+        <Portfolio isSmallScreen={isSmallScreen} />
       </main>
       <Footer />
     </div>
