@@ -114,6 +114,7 @@
 
 .eyes {
   display: inline-block;
+  font-style: normal;
 }
 
 .gh-link {
@@ -126,9 +127,6 @@
   font-size: 1.5rem;
   text-decoration: none;
   color: inherit;
-  transition:
-    background 0.2s ease,
-    border-color 0.2s ease;
 }
 
 .gh-link:hover,
