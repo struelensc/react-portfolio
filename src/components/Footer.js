@@ -8,23 +8,19 @@ function Footer() {
     <footer className="footer-extended">
       <div className="container pt-5 d-flex flex-column align-items-center justify-content-center">
         <div className="py-4">
-          <h1>
-            <span className="tertiaryAccent">&lt; </span>
-            <span>CS</span>
-            <span className="tertiaryAccent"> /&gt;</span>
-          </h1>
+          <h3>// thank you for stopping by</h3>
         </div>
         <div className="py-5">
-          <h1 className="one-liner text-center">
+          <h2 className="one-liner text-center">
             Curiosity: the secret ingredient behind my caffeinated coding
             sessions.
-          </h1>
+          </h2>
         </div>
         <div className="py-5">
           <ContactList />
         </div>
         <div className="py-5">
-          <h1 className="made-with d-flex align-items-center">
+          <h2 className="made-with d-flex align-items-center">
             Made with
             <span>
               <FontAwesomeIcon
@@ -34,7 +30,7 @@ function Footer() {
               />
             </span>
             React
-          </h1>
+          </h2>
         </div>
       </div>
     </footer>

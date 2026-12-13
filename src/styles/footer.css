@@ -4,8 +4,9 @@
 
 .footer-extended,
 footer .contactList a,
-footer h1 {
-  color: var(--text);
+footer h2 {
+  color: var(--accenttext);
+  font-size: 3rem;
 }
 
 footer .one-liner {
@@ -15,6 +16,7 @@ footer .one-liner {
 
 footer .made-with {
   font-size: 1.8rem;
+  color: var(--secondarytext);
 }
 
 .contactList img {
