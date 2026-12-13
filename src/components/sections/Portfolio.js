@@ -59,7 +59,7 @@ function Work() {
 
   return (
     <section id="works">
-      <h2 className="py-5 statement-text">Some things I've worked on</h2>
+      <h3 className="py-5 statement-text">Some things I've worked on</h3>
       <div class="coming-soon">
         <div class="status">
           <span class="label">Check back later...</span>

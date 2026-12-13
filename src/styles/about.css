@@ -1,5 +1,5 @@
 #about {
-  background-color: var(--mainAccent);
+  background-color: var(--altersec);
 }
 
 #aboutContent {
@@ -10,7 +10,7 @@
 
 #aboutContent h2,
 #aboutContent p {
-  color: var(--lighter);
+  color: var(--text);
 }
 
 #aboutContent h2 {

@@ -8,7 +8,7 @@ export default function About({ isSmallScreen }) {
     <section className="p-md-5 p-2 d-flex justify-content-center" id="greeting">
       <Container className="d-flex flex-column align-items-center">
         <div className="text-center">
-          <h1 className="statement-text">
+          <h2 className="statement-text">
             {isSmallScreen ? (
               <>
                 Coding
@@ -18,7 +18,7 @@ export default function About({ isSmallScreen }) {
             ) : (
               <>Coding, Astrophysics, & Tea</>
             )}
-          </h1>
+          </h2>
         </div>
         <div className="profilePhotoContainer">
           <img className="profilePhoto" alt="Courtney" src={photo} />

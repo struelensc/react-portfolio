@@ -3,9 +3,9 @@
 }
 
 #skills .container {
-  background-color: #ffff;
+  background-color: var(--cards);
   max-width: 1200px;
-  border: 1px solid #ebebff;
+  border: 1px solid var(--borders);
   border-radius: 12px;
   box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
   padding: 4rem;
@@ -13,6 +13,7 @@
 
 #skills h2 {
   font-size: 3.5rem;
+  color: var(--text);
 }
 
 #skills ul {
@@ -21,11 +22,11 @@
 
 #skills li {
   font-size: 19px;
-  color: var(--secondaryAccent);
+  color: var(--secondarytext);
 }
 
 #skills li:hover {
-  color: var(--mainAccent);
+  color: var(--highlight);
   transition: color 0.5s;
 }
 

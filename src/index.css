@@ -1,11 +1,19 @@
 /* General styling */
 
 :root {
-  --lighter: #ebebff;
-  --dark: #1c211e;
-  --mainAccent: #7209b7; /*pink*/
-  --secondaryAccent: #f72585; /*darkorange*/
-  --tertiaryAccent: #4cc9f0; /*green*/
+  color-scheme: dark;
+
+  /* Twilight palette */
+  --bg: #14121f;
+  --altersec: #1a1728;
+  --cards: #242139;
+  --borders: #2f2b47;
+  --text: #ece9f5;
+  --secondarytext: #a8a3c2;
+  --accenttext: #9d8cff;
+  --buttons: #6f4de0;
+  --highlight: #f2a65a;
+  --focus: #4cc9f0;
 }
 
 html {
@@ -17,7 +25,7 @@ html {
 body {
   font-family: "Noto Sans", sans-serif;
   font-weight: 500;
-  background-color: #ffff;
+  background-color: var(--bg);
   font-size: 19px;
   position: absolute;
   width: 100%;

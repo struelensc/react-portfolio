@@ -1,15 +1,16 @@
 .footer-extended {
-  background-color: var(--mainAccent);
+  background-color: var(--altersec);
 }
 
 .footer-extended,
 footer .contactList a,
 footer h1 {
-  color: var(--lighter);
+  color: var(--text);
 }
 
 footer .one-liner {
   font-size: 2rem;
+  color: var(--secondarytext);
 }
 
 footer .made-with {
@@ -25,7 +26,7 @@ footer {
 }
 
 footer .icon {
-  color: var(--secondaryAccent);
+  color: var(--accenttext);
 }
 
 footer .contactList a span {
