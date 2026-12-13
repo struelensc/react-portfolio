@@ -12,7 +12,7 @@ import {
   faGit,
   faReact,
   faGithub,
-  // faPython,
+  faPython,
 } from "@fortawesome/free-brands-svg-icons";
 
 import {
@@ -32,5 +32,5 @@ library.add(
   faReact,
   faArrowUpRightFromSquare,
   faGithub,
-  // faPython,
+  faPython,
 );
