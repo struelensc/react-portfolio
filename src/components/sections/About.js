@@ -17,11 +17,6 @@ export default function About() {
               something bigger than myself.
               <br />
               <br />
-              I'm endlessly curious and driven by a passion for continuous
-              learning and growth. I don't back down from a challenge,
-              especially when fueled by caffeine.
-              <br />
-              <br />
               I'm happy you found my tiny part of the internet and it's nice to
               meet you.
             </p>
