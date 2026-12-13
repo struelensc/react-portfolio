@@ -13,6 +13,10 @@
   color: var(--text);
 }
 
+#aboutContent p span {
+  color: var(--highlight);
+}
+
 #aboutContent h2 {
   font-size: 4rem;
 }
