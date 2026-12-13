@@ -1,6 +1,6 @@
 nav {
-  max-width: 1344px;
-  margin: 0 auto 3rem auto;
+  width: 100%;
+  margin-bottom: 3rem;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -10,6 +10,8 @@ nav {
 }
 
 .header-wrapper {
+  max-width: 1344px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   gap: 1rem;
